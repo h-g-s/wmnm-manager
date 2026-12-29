@@ -1,0 +1,3 @@
+*.o
+/wmnm-manager
+__pycache__/
